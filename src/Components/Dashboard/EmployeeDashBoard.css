@@ -1,0 +1,78 @@
+.header-part{
+     display: flex;
+     justify-content:space-between
+}
+
+.Author-name{
+     color: white !important;
+     width: 14%;
+     font-weight: 300;
+}
+
+.log-out{
+      padding: 1px 50px;
+      background-color: red;
+      color: white;
+      height: 50px;
+      margin-top: 15px;
+      border-radius: 10px;
+      border: 2px solid black;
+      cursor: pointer;
+}
+
+.task-status{
+       display: flex;
+       justify-content: space-between;
+}
+
+.task-card{
+      background-color: rgb(79, 168, 79);
+      width: 35%;
+      height: 10%;
+      margin-left: 5px;
+      padding: 3px;
+      border-radius: 10px;
+      color: white;
+}
+
+.content{
+     margin-left: 30px;
+}
+
+.content p{
+      margin-top: -13px;
+}
+
+.task-details {
+     width: 30%;
+     background-color: rgb(30, 24, 24);
+     margin-top: 30px;
+     display: flex;
+     gap: 15px;
+     overflow-x: auto;
+     flex-wrap: nowrap;
+     padding: 10px;
+     white-space: nowrap;
+  }
+  
+.task-details > div {
+     width: 30%;
+     background: bisque;
+     padding: 15px;
+     border-radius: 10px;
+}
+
+.task-priority{
+     display: flex;
+     justify-content: space-between;
+}
+
+.task-priority p{
+     color: red;
+   
+}
+
+.task-title{
+     width: 100%;
+     word-wrap: break-word;
+}

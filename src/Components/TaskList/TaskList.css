@@ -1,0 +1,37 @@
+.task-list{
+     background-color: rgb(26, 24, 24);
+     display: flex;
+     padding: 12px;
+     justify-content: space-around;
+}
+
+.task-details{
+     display: flex;
+     flex-direction: column;
+     width: 60%;
+     background-color: transparent;
+}
+
+.task-details >label{ 
+    color: white;
+}
+
+.task-description{
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    background-color: transparent;
+    margin-top: 20px;
+}
+
+.task-description >label{ 
+    color: white;
+    
+}
+
+.task-description > button{
+     padding: 5px 70px;
+     margin-top: 10px;
+     background-color: rgb(62, 115, 62);
+     color: white;
+}
